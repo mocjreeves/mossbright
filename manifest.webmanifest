@@ -18,19 +18,19 @@
  ],
  "icons": [
   {
-   "src": "icon-v32-192.png",
+   "src": "icon-v33-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-v32-512.png",
+   "src": "icon-v33-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-v32-mask.png",
+   "src": "icon-v33-mask.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"

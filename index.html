@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="description" content="Mossbright, a 3D adventure of twelve dungeons and twelve relics.">
-<meta property="og:title" content="Mossbright"><meta property="og:description" content="A 3D adventure of twelve dungeons and twelve relics."><meta property="og:image" content="icon-v32-512.png">
+<meta property="og:title" content="Mossbright"><meta property="og:description" content="A 3D adventure of twelve dungeons and twelve relics."><meta property="og:image" content="icon-v33-512.png">
 <meta name="theme-color" content="#0c130f">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Mossbright">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-v32-192.png">
-<link rel="apple-touch-icon" href="icon-v32-180.png">
+<link rel="icon" href="icon-v33-192.png">
+<link rel="apple-touch-icon" href="icon-v33-180.png">
 <title>Mossbright</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -249,7 +249,7 @@ canvas.xmap{position:static;inset:auto;display:block;margin:6px auto;border-radi
 
     <div class="screen" id="title">
       <div class="card">
-        <!--EMBLEM--><svg class="emblem" viewBox="0 0 100 100" role="img" aria-label="Mossbright logo"><defs><radialGradient id="lgBg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fae6aa"/><stop offset=".5" stop-color="#96c8e6"/><stop offset="1" stop-color="#3264a0"/></radialGradient></defs><rect width="100" height="100" fill="url(#lgBg)"/><path d="M0 52L100 52L100 100L0 100Z" fill="#5a9a48"/><path d="M8 99.9L38 52L62 52L92 99.9Z" fill="#3a3c44"/><path d="M48.84 56L51.16 56L51.16 61.24L48.84 61.24Z" fill="#f3c94b"/><path d="M48.44 66L51.56 66L51.56 71.84L48.44 71.84Z" fill="#f3c94b"/><path d="M47.96 78L52.04 78L52.04 84.56L47.96 84.56Z" fill="#f3c94b"/><path d="M47.4 92L52.6 92L52.6 99.4L47.4 99.4Z" fill="#f3c94b"/><path d="M58 22L72 14L84 18L90 28L96 26L90 40L78 32L84 30L80 24L72 22L62 28Z" fill="#ffffff"/><path d="M41 98L42 80L50 78L58 80L59 98L53 98L50 86L47 98Z" fill="#2c3e6a"/><path d="M39 82L40 62L50 59L60 62L61 82Z" fill="#1f8a8f"/><path d="M40 62L34 78L37 79L42 67Z" fill="#1f8a8f"/><path d="M60 62L66 78L63 79L58 67Z" fill="#1f8a8f"/><circle cx="35.5" cy="79.5" r="2" fill="#c99a6c"/><circle cx="64.5" cy="79.5" r="2" fill="#c99a6c"/><path d="M47.5 54L52.5 54L52.5 60L47.5 60Z" fill="#c99a6c"/><circle cx="50" cy="48" r="7.5" fill="#2a1c14"/></svg>
+        <!--EMBLEM--><svg class="emblem" viewBox="0 0 100 100" role="img" aria-label="Mossbright logo"><defs><radialGradient id="lgBg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fff0c8"/><stop offset=".5" stop-color="#aadcc8"/><stop offset="1" stop-color="#3c8278"/></radialGradient></defs><rect width="100" height="100" fill="url(#lgBg)"/><path d="M0 78L100 78L100 100L0 100Z" fill="#c8c4bc"/><path d="M0 76L100 76L100 79L0 79Z" fill="#a8a49c"/><path d="M46 50L54 50L54 80L46 80Z" fill="#6a4a30"/><circle cx="50" cy="34" r="20" fill="#3f8a3a"/><circle cx="38" cy="40" r="12" fill="#4f9a44"/><circle cx="62" cy="40" r="12" fill="#4f9a44"/><circle cx="50" cy="24" r="12" fill="#5aaa4c"/><circle cx="12" cy="94" r="1.4" fill="#ffffff"/><circle cx="20" cy="92" r="1.4" fill="#ffffff"/><circle cx="28" cy="89" r="1.4" fill="#ffffff"/><circle cx="36" cy="87" r="1.4" fill="#ffffff"/><circle cx="44" cy="86" r="1.4" fill="#ffffff"/><circle cx="52" cy="86" r="1.4" fill="#ffffff"/><circle cx="60" cy="87" r="1.4" fill="#ffffff"/><circle cx="68" cy="89" r="1.4" fill="#ffffff"/><path d="M74 86L80 91L72 93Z" fill="#ffffff"/><path d="M80 98L82 86L86 85L90 86L93 98L90 98L86 90L83 98Z" fill="#2c3e6a"/><path d="M80 87L81 74L86 72L91 74L92 87Z" fill="#1f8a8f"/><circle cx="86" cy="67" r="4.5" fill="#c99a6c"/><path d="M81.5 66L82.5 62.5L86 61L89.5 62.5L90.5 66L88 64L84 64Z" fill="#2a1c14"/></svg>
         <div class="logo">Mossbright</div>
         <div class="modes">
           <div class="mode"><h3>Adventure</h3><p>Twelve dungeons, twelve relics. Then face the Bramble Warden.</p>
@@ -4517,6 +4517,11 @@ function xSpawnPed(near){
   const p=XW.p,bi=clamp(Math.floor(p.x/BP)+Math.floor(rnd(-1,2)),0,BN-1),bj=clamp(Math.floor(p.z/BP)+Math.floor(rnd(-1,2)),0,BN-1),k=Math.floor(Math.random()*4),a=xCorner(bi,bj,k),q=Object.assign(xLook(),{at:[bi,bj,k],x:a[0],z:a[1],y:0.15,yaw:0,ph:Math.random()*6,sp:0,ws:rnd(1.1,1.7),name:xName(XW.c),from:pk(XW.c.from),mood:Math.random(),wait:0,down:0});xPedNext(q);
   const b=xCorner(...q.to),t=Math.random();q.x=lerp(a[0],b[0],t);q.z=lerp(a[1],b[1],t);const d=Math.hypot(q.x-p.x,q.z-p.z);if(d<(near?7:26)||d>78)return;XW.peds.push(q);
 }
+/* ---- release 33: people step around trees, mailboxes and other props instead of walking into them ---- */
+function xAvoid(q,dt){if(q.sp<0.3){q.avT=0;return;}if(q.avT>0)q.avT-=dt;else{const sa=Math.sin(q.yaw),ca=Math.cos(q.yaw),o={x:q.x+sa*0.85,z:q.z+ca*0.85,wet:1},h=xPush(o,0.34);
+    if(h&&h.n){const n=h.n,dn=sa*n[0]+ca*n[1];if(dn<0.25){let tx=sa-dn*n[0],tz=ca-dn*n[1];if(Math.hypot(tx,tz)<0.3){const s=Math.random()<0.5?1:-1;tx=-n[1]*s;tz=n[0]*s;}q.avA=Math.atan2(tx,tz);q.avT=0.7;}}}
+  if(q.avT>0)q.yaw+=angDiff(q.avA,q.yaw)*Math.min(1,dt*9);}
+function xStuck(q,ox,oz,dt){if(q.sp<0.3){q.stk=0;return;}const mv=Math.hypot(q.x-ox,q.z-oz);q.stk=mv<q.sp*dt*0.35?(q.stk||0)+dt:Math.max(0,(q.stk||0)-dt*2);if(q.stk>0.5){q.avA=q.yaw+(Math.random()<0.5?1.7:-1.7);q.avT=1.1;q.stk=0;}}
 function xPedsTick(dt){
   const p=XW.p,h=xNow(XW.c).h,busy=h<5?0.35:h<7?0.6:h>22?0.6:1,cap=Math.round((coarse?24:32)*busy*(XW.wx.rain>0.6?0.6:1));let n=0;for(const q of XW.peds)if(!q.fix)n++;if(n<cap)xSpawnPed(XW.fresh);
   for(const q of XW.peds){
@@ -4540,7 +4545,7 @@ function xPedsTick(dt){
         if(d<1.1&&!p.car){const k=1.1-d;q.x+=(q.x-p.x)/(d||1)*k;q.z+=(q.z-p.z)/(d||1)*k;if(p.sp>4&&Math.random()<dt*2)xSay(q,pk(['Hey!','Watch where you are going!','Excuse you!']));}
       }
     }
-    q.x+=Math.sin(q.yaw)*q.sp*dt;q.z+=Math.cos(q.yaw)*q.sp*dt;q.ph+=q.sp*dt*(q.sp>2.4?3.1:4.2);xPush(q,0.28);q.y=xGroundY(q.x,q.z);
+    xAvoid(q,dt);const _ox=q.x,_oz=q.z;q.x+=Math.sin(q.yaw)*q.sp*dt;q.z+=Math.cos(q.yaw)*q.sp*dt;q.ph+=q.sp*dt*(q.sp>2.4?3.1:4.2);xPush(q,0.28);xStuck(q,_ox,_oz,dt);q.y=xGroundY(q.x,q.z);
     if(p.car&&d<9&&Math.hypot(p.car.vx,p.car.vz)>9&&Math.random()<dt*1.5&&!q.flee){q.flee=2.2;if(Math.random()<0.3)xSay(q,pk(['Whoa!','Slow down!','Look out!']));}
   }
   if(XW.peds.some(q=>q.gone))XW.peds=XW.peds.filter(q=>!q.gone);
@@ -4723,7 +4728,7 @@ function xOffers(){ // keep five people around town who need something
 function xOffer(q){const j=q.offer,end=()=>{q.talk=0;};if(XW.job)return xPanel(q.name,'"Finish what you are doing first. I will be here."',[['Will do',end]]);
   xPanel(q.name,j.intro,[['I will do it for '+xMoney(j.pay)+(j.time?' · '+j.time+' s':''),()=>{end();q.done=1;q.offer=null;q.fix=1;q.emp=1;xJobStart(j);},'good'],['Ask for more',()=>{if(Math.random()<0.4+Math.min(0.4,XG.charm*0.05)){j.pay=Math.round(j.pay*1.3);XG.charm+=0.1;xPanel(q.name,'"Fine. '+xMoney(j.pay)+', but be quick."',[['Deal',()=>{end();q.done=1;q.offer=null;xJobStart(j);},'good'],['Leave it',end]]);}else{XG.charm+=0.03;xPanel(q.name,'"That is all I have. Take it or leave it."',[['Take it',()=>{end();q.done=1;q.offer=null;xJobStart(j);},'good'],['Leave it',end]]);}}],['Not now',end]]);}
 function xJobStart(j){XW.job=j;if(j.spawn){const c=xCar(j.spawn.k,j.spawn.x,j.spawn.z,Math.random()<0.5?0:Math.PI,{parked:1,keep:1,job:1,lend:1,col:'#e0a03a'});j.car=c;}j.onCrash=d=>{if(j.frag){j.dmg+=d;if(j.dmg>70)xJobFail('You wrecked it.');}};SFX.level();xToast(j.t+' started.');if(j.steps[0].k==='tail'){const s=xRandSpot(12,30),q=xSpawnFix(s[0],s[1],{lead:1,fix:1,keep:1});const bi=clamp(Math.floor(q.x/BP),0,BN-1),bj=clamp(Math.floor(q.z/BP),0,BN-1);q.at=[bi,bj,0];xPedNext(q);q.legs=5;j.mark=q;}}
-function xLeadTick(q,dt,d){const b=xCorner(...q.to),dx=b[0]-q.x,dz=b[1]-q.z;if(Math.hypot(dx,dz)<1.2){q.at=q.to;xPedNext(q);q.legs--;q.wait=Math.random()<0.5?2:0;if(q.legs<=0){q.lead=0;q.arr=1;return;}}if(q.wait>0){q.wait-=dt;q.sp=0;q.yaw+=dt*1.6;return;}q.sp=1.75;const a=Math.atan2(dx,dz);q.yaw+=angDiff(a,q.yaw)*Math.min(1,dt*5);q.x+=Math.sin(q.yaw)*q.sp*dt;q.z+=Math.cos(q.yaw)*q.sp*dt;q.ph+=q.sp*dt*4.2;xPush(q,0.28);q.y=xGroundY(q.x,q.z);}
+function xLeadTick(q,dt,d){const b=xCorner(...q.to),dx=b[0]-q.x,dz=b[1]-q.z;if(Math.hypot(dx,dz)<1.2){q.at=q.to;xPedNext(q);q.legs--;q.wait=Math.random()<0.5?2:0;if(q.legs<=0){q.lead=0;q.arr=1;return;}}if(q.wait>0){q.wait-=dt;q.sp=0;q.yaw+=dt*1.6;return;}q.sp=1.75;const a=Math.atan2(dx,dz);q.yaw+=angDiff(a,q.yaw)*Math.min(1,dt*5);xAvoid(q,dt);const _ox=q.x,_oz=q.z;q.x+=Math.sin(q.yaw)*q.sp*dt;q.z+=Math.cos(q.yaw)*q.sp*dt;q.ph+=q.sp*dt*4.2;xPush(q,0.28);xStuck(q,_ox,_oz,dt);q.y=xGroundY(q.x,q.z);}
 function xJobFail(why){const j=XW.job;if(!j)return;XW.job=null;if(j.ride)j.ride.gone=1;if(j.mark)j.mark.gone=1;if(j.q&&!j.q.off2)j.q.gone=1;if(j.car){j.car.job=0;j.car.lend=1;}xToast('Job failed. '+why,4);tone(220,0.4,'sawtooth',0.2,110);xRep(-1);if(j.story)xToast('Try again from your phone. '+why,4);}
 function xJobDone(j){const lk=Date.now()<XG.luck?1.15:1,bonus=j.time?Math.max(0,Math.round(j.pay*0.35*(j.left/j.time))):0,dm=j.frag?Math.round(j.pay*0.5*clamp(j.dmg/70,0,1)):0,n=Math.round((j.pay+bonus+(j.bonus||0)-dm)*lk);XW.job=null;if(j.ride)j.ride.gone=1;if(j.mark)j.mark.gone=1;if(j.q&&!j.q.offer&&!j.q.off2)j.q.gone=1;if(j.car){j.car.job=0;}XG.jobs++;xRep(3);const lv=xLevel();xEarn(n,j.t);if(xLevel()>lv)xToast('You are now level '+xLevel()+'. Jobs pay more.');SFX.chest();if(j.story!==undefined){XG.story=Math.max(XG.story,j.story+1);const C=XST[j.story];setTimeout(()=>{if(XW.on)xPanel(C.who,C.out,[['Onward',()=>{}]]);},700);}xSave();}
 function xStepDone(){const j=XW.job,s=j.steps[j.i];if(s.bonus)j.bonus=(j.bonus||0)+s.bonus;j.i++;if(j.i>=j.steps.length){if(j.end)j.end(j);else xJobDone(j);}else{tone(660,0.1,'square',0.18);tone(990,0.14,'square',0.18,0,0.09);xSave();}}
@@ -5272,7 +5277,7 @@ function xFoeTick(q,dt,d){
   if(q.thug&&dd>45&&!q.mug){q.sp=0;return true;}if(q.mug&&dd>90){q.gone=1;if(q.took)xToast('The mugger got away with '+xMoney(q.took)+'.',2.2);return true;}
   if(q.gun&&dd>4&&dd<26&&xClear(q.x,q.z,tx,tz)===1){q.sp=lerp(q.sp,0,Math.min(1,dt*6));q.aim=1;if(q.hitCd<=0){q.hitCd=rnd(0.9,1.5);const hit=Math.random()<(p.car?0.5:0.32)*(p.sp>4?0.6:1);const ex=hit?tx:tx+rnd(-2,2),ez=hit?tz:tz+rnd(-2,2);xTracer(q.x+Math.sin(q.yaw)*0.5,(q.y||0)+1.4,q.z+Math.cos(q.yaw)*0.5,ex,p.car?(p.car.alt||0)+1:p.y+1.2,ez,'#ffb08a');noise(0.08,0.35*(1-Math.min(1,dd/70)),1600);if(hit)xHurt(p.car?3:6,'shot');}return true;}
   q.aim=0;if(p.car&&Math.hypot(p.car.vx||0,p.car.vz||0)>4){q.sp=0;return true;}
-  if(dd>1.35){q.sp=lerp(q.sp,q.thug?4.2:3.8,Math.min(1,dt*5));q.x+=Math.sin(q.yaw)*q.sp*dt;q.z+=Math.cos(q.yaw)*q.sp*dt;q.ph+=q.sp*dt*3.1;xPush(q,0.28);q.y=xGroundY(q.x,q.z);}
+  if(dd>1.35){q.sp=lerp(q.sp,q.thug?4.2:3.8,Math.min(1,dt*5));xAvoid(q,dt);const _ox=q.x,_oz=q.z;q.x+=Math.sin(q.yaw)*q.sp*dt;q.z+=Math.cos(q.yaw)*q.sp*dt;q.ph+=q.sp*dt*3.1;xPush(q,0.28);xStuck(q,_ox,_oz,dt);q.y=xGroundY(q.x,q.z);}
   else{q.sp=0;if(q.hitCd<=0&&!p.car){q.hitCd=rnd(0.8,1.3);q.atk={k:Math.random()<0.25?'kick':'jab',t:0,side:Math.random()<0.5?0:1,pend:1};}}
   return true;
 }
