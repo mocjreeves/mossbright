@@ -1,6 +1,6 @@
 // keeps the game on the device so it opens without a connection
-const CACHE = 'mossbright-80dccbc54d';
-const LOCAL = ['./', 'manifest.webmanifest', 'icon-v34-192.png', 'icon-v34-512.png', 'icon-v34-180.png', 'icon-v34-mask.png'];
+const CACHE = 'mossbright-fc647e3bce';
+const LOCAL = ['./', 'manifest.webmanifest', 'icon-v35-192.png', 'icon-v35-512.png', 'icon-v35-180.png', 'icon-v35-mask.png'];
 const REMOTE = ["https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js", "https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Pixelify+Sans:wght@500;700&display=swap"];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(CACHE);
